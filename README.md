@@ -14,12 +14,6 @@ Ecompra e uma aplicacao web instalavel para organizar produtos e listas de compr
 
 ## Executar localmente
 
-Na pasta do projeto, inicie um servidor HTTP:
-
-```sh
-python3 -m http.server 8000
-```
-
 Abra `http://localhost:8000`. A camera e as notificacoes dependem de permissao do navegador e de um contexto seguro (HTTPS ou localhost). Os produtos e a lista ficam neste dispositivo e navegador; nao ha sincronizacao com servidor.
 
 ## Estrutura
