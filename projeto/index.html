@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#166b53">
+    <meta name="description" content="Organize seus produtos e monte sua lista de compras com o Ecompra.">
+    <title>Ecompra — sua vitrine</title>
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body data-page="catalog">
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="Ecompra, início">
+        <img src="./icon.svg" alt="" width="42" height="42">
+        <span>Ecompra<small>compras mais simples</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="./index.html" aria-current="page">Vitrine</a>
+        <a href="./adicionar.html">Adicionar produto</a>
+        <a href="./favoritos.html">Favoritos</a>
+        <a href="./carrinho.html">Lista <span class="nav-count" data-cart-count>0</span></a>
+      </nav>
+    </header>
+
+    <main class="page-shell">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">SEU MERCADO, DO SEU JEITO</p>
+          <h1>Comprar bem começa com <span>organização.</span></h1>
+          <p>Cadastre produtos, compare preços e monte sua lista — tudo salvo no seu dispositivo.</p>
+          <a class="button button-light" href="./adicionar.html">＋ Cadastrar produto</a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <span class="hero-sparkle">✳</span>
+          <div class="basket"><span>🥬</span><span>🥖</span><span>🍊</span></div>
+          <span class="hero-note">Feito para facilitar</span>
+        </div>
+      </section>
+
+      <section class="section-heading">
+        <div>
+          <p class="eyebrow">ENCONTRE SEUS PRODUTOS</p>
+          <h2>Vitrine de produtos</h2>
+        </div>
+        <label class="search-box">
+          <span class="visually-hidden">Buscar produtos</span>
+          <span aria-hidden="true">⌕</span>
+          <input id="catalog-search" type="search" placeholder="Buscar produto..." autocomplete="off">
+        </label>
+      </section>
+
+      <div class="catalog-toolbar">
+        <p id="catalog-summary" class="muted-copy" aria-live="polite">Carregando produtos…</p>
+        <button class="button button-outline button-small" id="enable-notifications" type="button">Ativar avisos</button>
+      </div>
+      <p class="status-message" id="page-status" role="status" aria-live="polite"></p>
+      <section class="product-grid" id="product-grid" aria-label="Produtos cadastrados"></section>
+    </main>
+
+    <footer class="site-footer">Seus dados ficam salvos neste dispositivo. <span>Feito com cuidado pelo Ecompra.</span></footer>
+  </body>
+</html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#166b53">
+    <meta name="description" content="Cadastre um produto no Ecompra usando a câmera ou uma foto.">
+    <title>Adicionar produto — Ecompra</title>
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body data-page="add">
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="Ecompra, início">
+        <img src="./icon.svg" alt="" width="42" height="42">
+        <span>Ecompra<small>compras mais simples</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="./index.html">Vitrine</a>
+        <a href="./adicionar.html" aria-current="page">Adicionar produto</a>
+        <a href="./favoritos.html">Favoritos</a>
+        <a href="./carrinho.html">Lista <span class="nav-count" data-cart-count>0</span></a>
+      </nav>
+    </header>
+
+    <main class="page-shell narrow-shell">
+      <a class="back-link" href="./index.html">← Voltar à vitrine</a>
+      <section class="section-heading page-title">
+        <div>
+          <p class="eyebrow">NOVO NA SUA VITRINE</p>
+          <h1>Adicionar produto</h1>
+          <p class="muted-copy">Registre os detalhes e tire uma foto para reconhecer o produto depois.</p>
+        </div>
+      </section>
+
+      <form class="form-card" id="product-form">
+        <div class="camera-panel">
+          <div class="camera-preview">
+            <video id="camera-video" autoplay muted playsinline hidden></video>
+            <img id="photo-preview" alt="Prévia da foto do produto" hidden>
+            <div class="camera-placeholder" id="camera-placeholder">
+              <span aria-hidden="true">📷</span>
+              <strong>Uma foto ajuda a identificar</strong>
+              <span>Use a câmera ou escolha uma imagem.</span>
+            </div>
+          </div>
+          <div class="camera-actions">
+            <button class="button button-outline" id="start-camera" type="button">Abrir câmera</button>
+            <button class="button button-primary" id="capture-photo" type="button" disabled>Capturar foto</button>
+            <label class="button button-outline file-button" for="photo-file">Escolher foto</label>
+            <input id="photo-file" type="file" accept="image/*" capture="environment">
+          </div>
+          <p class="helper-copy" id="camera-status" role="status" aria-live="polite">A câmera precisa da sua permissão. A foto fica salva apenas neste dispositivo.</p>
+        </div>
+        <canvas id="photo-canvas" hidden></canvas>
+
+        <div class="form-fields">
+          <label class="field">
+            <span>Nome do produto <b aria-hidden="true">*</b></span>
+            <input name="name" type="text" maxlength="80" placeholder="Ex.: Café em pó" required>
+          </label>
+          <div class="field-row">
+            <label class="field">
+              <span>Preço (R$) <b aria-hidden="true">*</b></span>
+              <input name="price" type="number" min="0.01" step="0.01" placeholder="0,00" required>
+            </label>
+            <label class="field">
+              <span>Quantidade disponível <b aria-hidden="true">*</b></span>
+              <input name="stock" type="number" min="0" step="1" value="1" required>
+            </label>
+          </div>
+          <label class="field">
+            <span>Descrição</span>
+            <textarea name="description" rows="3" maxlength="240" placeholder="Marca, tamanho ou outros detalhes"></textarea>
+          </label>
+          <p class="status-message" id="page-status" role="status" aria-live="polite"></p>
+          <button class="button button-primary button-wide" type="submit">Salvar produto</button>
+        </div>
+      </form>
+    </main>
+    <footer class="site-footer">Seus produtos ficam salvos localmente no IndexedDB.</footer>
+  </body>
+</html>

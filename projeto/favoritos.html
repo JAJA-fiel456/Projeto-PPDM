@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#166b53">
+    <meta name="description" content="Acesse seus produtos favoritos no Ecompra.">
+    <title>Favoritos — Ecompra</title>
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body data-page="favorites">
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="Ecompra, início">
+        <img src="./icon.svg" alt="" width="42" height="42">
+        <span>Ecompra<small>compras mais simples</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="./index.html">Vitrine</a>
+        <a href="./adicionar.html">Adicionar produto</a>
+        <a href="./favoritos.html" aria-current="page">Favoritos</a>
+        <a href="./carrinho.html">Lista <span class="nav-count" data-cart-count>0</span></a>
+      </nav>
+    </header>
+    <main class="page-shell">
+      <section class="section-heading page-title">
+        <div>
+          <p class="eyebrow">SEUS QUERIDINHOS</p>
+          <h1>Produtos favoritos</h1>
+          <p class="muted-copy">Acesse rapidamente os produtos que você marcou com carinho.</p>
+        </div>
+      </section>
+      <p class="status-message" id="page-status" role="status" aria-live="polite"></p>
+      <section class="product-grid" id="product-grid" aria-label="Produtos favoritos"></section>
+    </main>
+    <footer class="site-footer">Seus favoritos ficam salvos neste dispositivo.</footer>
+  </body>
+</html>

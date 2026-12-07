@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#166b53">
+    <meta name="description" content="Organize sua lista de compras e confira o total estimado.">
+    <title>Lista de compras — Ecompra</title>
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body data-page="cart">
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="Ecompra, início">
+        <img src="./icon.svg" alt="" width="42" height="42">
+        <span>Ecompra<small>compras mais simples</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="./index.html">Vitrine</a>
+        <a href="./adicionar.html">Adicionar produto</a>
+        <a href="./favoritos.html">Favoritos</a>
+        <a href="./carrinho.html" aria-current="page">Lista <span class="nav-count" data-cart-count>0</span></a>
+      </nav>
+    </header>
+    <main class="page-shell narrow-shell">
+      <section class="section-heading page-title">
+        <div>
+          <p class="eyebrow">PLANEJE SUAS COMPRAS</p>
+          <h1>Minha lista</h1>
+          <p class="muted-copy">Ajuste quantidades e confira o valor estimado dos seus produtos.</p>
+        </div>
+      </section>
+      <p class="status-message" id="page-status" role="status" aria-live="polite"></p>
+      <section class="cart-card">
+        <ul class="cart-list" id="cart-list" aria-label="Itens da lista de compras"></ul>
+        <div class="cart-summary">
+          <span>Total estimado</span>
+          <strong id="cart-total">R$ 0,00</strong>
+        </div>
+        <button class="button button-primary button-wide" id="clear-cart" type="button" disabled>Concluir lista</button>
+        <a class="continue-link" href="./index.html">＋ Adicionar mais produtos</a>
+      </section>
+    </main>
+    <footer class="site-footer">O total é uma estimativa com base nos preços cadastrados.</footer>
+  </body>
+</html>

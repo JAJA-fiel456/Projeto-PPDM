@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Ecompra">
+  <rect width="128" height="128" rx="30" fill="#166b53"/>
+  <path d="M33 42h62l-6 44H40l-7-44Z" fill="#fff"/>
+  <path d="M48 46a16 16 0 0 1 32 0" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="8"/>
+  <circle cx="49" cy="99" r="6" fill="#f3bd55"/>
+  <circle cx="81" cy="99" r="6" fill="#f3bd55"/>
+  <path d="M49 60h30M49 72h20" stroke="#166b53" stroke-linecap="round" stroke-width="5"/>
+</svg>

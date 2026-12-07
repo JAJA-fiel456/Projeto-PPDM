@@ -1,0 +1,18 @@
+{
+  "name": "Ecompra - Lista de compras",
+  "short_name": "Ecompra",
+  "description": "Organize produtos, precos, favoritos e listas de compras.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f8f6",
+  "theme_color": "#166b53",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
